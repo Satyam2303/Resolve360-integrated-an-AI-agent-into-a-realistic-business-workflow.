@@ -1,0 +1,14 @@
+transaction_id,customer_id,order_id,amount,type,status,created_at,reference_transaction_id
+TX-701,CUST-1042,ORD-5021,89.99,charge,completed,2026-07-06,
+TX-702,CUST-1042,ORD-5021,89.99,charge,completed,2026-07-06,
+TX-710,CUST-1001,ORD-5101,59.99,charge,completed,2026-07-01,
+TX-711,CUST-1002,ORD-5102,45.00,charge,completed,2026-07-12,
+TX-712,CUST-1003,ORD-5103,249.99,charge,completed,2026-05-01,
+TX-713,CUST-1004,ORD-5104,329.99,charge,completed,2026-07-03,
+TX-714,CUST-1005,ORD-5105,399.99,charge,completed,2026-06-20,
+TX-715,CUST-1005,ORD-5105,399.99,refund,completed,2026-06-26,TX-714
+TX-716,CUST-1006,ORD-5106,79.99,charge,completed,2026-07-13,
+TX-717,CUST-1007,ORD-5107,129.99,charge,failed,2026-07-17,
+TX-718,CUST-1008,ORD-5108,119.99,charge,completed,2026-07-08,
+TX-719,CUST-1008,ORD-5108,119.99,charge,completed,2026-07-08,
+TX-720,CUST-1009,ORD-5109,289.99,charge,completed,2026-07-08,

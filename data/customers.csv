@@ -1,0 +1,11 @@
+customer_id,name,email,tier,account_status,created_at
+CUST-1042,Alex Smith,alex@example.com,Gold,active,2024-03-10
+CUST-1001,Maya Patel,maya@example.com,Silver,active,2025-01-15
+CUST-1002,Jordan Lee,jordan@example.com,Bronze,active,2025-08-01
+CUST-1003,Priya Shah,priya@example.com,Gold,active,2023-11-21
+CUST-1004,Noah Williams,noah@example.com,Platinum,active,2022-04-09
+CUST-1005,Emma Davis,emma@example.com,Silver,suspended,2024-12-11
+CUST-1006,Liam Brown,liam@example.com,Gold,active,2024-06-14
+CUST-1007,Sophia Garcia,sophia@example.com,Bronze,active,2026-02-18
+CUST-1008,Ethan Wilson,ethan@example.com,Gold,active,2023-07-30
+CUST-1009,Olivia Martinez,olivia@example.com,Platinum,active,2021-09-12

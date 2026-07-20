@@ -1,0 +1,113 @@
+[
+  {
+    "policy_id": "P-REF-001",
+    "title": "Duplicate charge refund",
+    "category": "billing",
+    "keywords": [
+      "duplicate charge",
+      "charged twice",
+      "double charge",
+      "two charges",
+      "billing"
+    ],
+    "rules": [
+      "A second completed charge for the same order and amount is eligible for a full refund.",
+      "Refund only the duplicate transaction, not the original valid charge.",
+      "A refund is a sensitive action and requires human approval."
+    ]
+  },
+  {
+    "policy_id": "P-CAN-001",
+    "title": "Cancelled order charged",
+    "category": "billing",
+    "keywords": [
+      "cancelled order",
+      "canceled order",
+      "charged after cancellation",
+      "cancelled but charged"
+    ],
+    "rules": [
+      "A completed charge for an order whose status is cancelled is eligible for a full refund.",
+      "A refund requires human approval."
+    ]
+  },
+  {
+    "policy_id": "P-DEL-001",
+    "title": "Missing delivery and replacement",
+    "category": "delivery",
+    "keywords": [
+      "not delivered",
+      "never arrived",
+      "missing package",
+      "delivery",
+      "replacement"
+    ],
+    "rules": [
+      "A shipped order with no delivery confirmation may receive a replacement after five calendar days from shipment.",
+      "Before five days, recommend carrier investigation rather than replacement.",
+      "Creating a replacement is a sensitive action and requires human approval."
+    ]
+  },
+  {
+    "policy_id": "P-DEL-002",
+    "title": "Delayed shipment",
+    "category": "delivery",
+    "keywords": [
+      "delayed",
+      "late shipment",
+      "tracking delayed"
+    ],
+    "rules": [
+      "A delayed package under five days should be investigated with the carrier.",
+      "Do not create a replacement unless the missing-delivery threshold is met or a supervisor approves an exception."
+    ]
+  },
+  {
+    "policy_id": "P-TKT-001",
+    "title": "Unresolved support ticket escalation",
+    "category": "support",
+    "keywords": [
+      "no response",
+      "unresolved ticket",
+      "open ticket",
+      "support last week",
+      "escalate"
+    ],
+    "rules": [
+      "An open support ticket older than five calendar days must be escalated.",
+      "Escalation should preserve the original ticket and attach the current case summary."
+    ]
+  },
+  {
+    "policy_id": "P-RFD-002",
+    "title": "Standard return window",
+    "category": "refund",
+    "keywords": [
+      "return",
+      "refund",
+      "outside policy",
+      "delivered order"
+    ],
+    "rules": [
+      "Standard product returns are eligible within 30 calendar days of delivery.",
+      "Requests outside 30 days require supervisor review and should not be automatically refunded."
+    ]
+  },
+  {
+    "policy_id": "P-RISK-001",
+    "title": "Sensitive action approval",
+    "category": "risk",
+    "keywords": [
+      "refund",
+      "replacement",
+      "account suspended",
+      "sensitive action",
+      "approval"
+    ],
+    "rules": [
+      "Refunds, replacement orders, and ticket escalations must not execute before explicit human approval.",
+      "Rejected actions must be recorded without changing source-system data.",
+      "Suspended accounts require manual review before any financial or fulfillment action."
+    ]
+  }
+]

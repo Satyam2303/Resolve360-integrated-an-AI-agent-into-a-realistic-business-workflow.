@@ -1,0 +1,7 @@
+ticket_id,customer_id,category,status,created_at,description,priority
+T-101,CUST-1042,delivery,open,2026-07-10,Order did not arrive,normal
+T-102,CUST-1002,billing,open,2026-07-16,Cancelled order still charged,normal
+T-103,CUST-1004,delivery,open,2026-07-08,Tracking has not moved,high
+T-104,CUST-1005,refund,closed,2026-06-25,Requested refund for tablet,normal
+T-105,CUST-1006,delivery,open,2026-07-16,Package is delayed,normal
+T-106,CUST-1009,delivery,open,2026-07-09,No response on missing package,high

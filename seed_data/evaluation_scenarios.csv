@@ -1,0 +1,51 @@
+scenario_id,customer_id,request,expected_tools,expected_actions,approval_required
+EVAL-001,CUST-1042,"My order never arrived, I was charged twice, and support has not replied.",crm|orders|billing|tickets|policy,refund|replacement|escalate_ticket,true
+EVAL-002,CUST-1002,I cancelled my order but the charge is still on my card.,crm|orders|billing|policy,refund,true
+EVAL-003,CUST-1004,My monitor never arrived and tracking has not changed.,crm|orders|tickets|policy,replacement|escalate_ticket,true
+EVAL-004,CUST-1006,My package is delayed by a few days.,crm|orders|tickets|policy,investigate_carrier,false
+EVAL-005,CUST-1007,The payment failed. Please tell me whether an order was created.,crm|orders|billing|policy,explain_payment_failure,false
+EVAL-006,CUST-1008,I see two charges for the smart speaker.,crm|orders|billing|policy,refund,true
+EVAL-007,CUST-1009,My package is missing and my old ticket is unanswered.,crm|orders|tickets|policy,replacement|escalate_ticket,true
+EVAL-008,CUST-1003,I want a refund for the chair I received more than a month ago.,crm|orders|billing|policy,manual_review,false
+EVAL-009,CUST-1005,Refund this tablet order again.,crm|orders|billing|policy,manual_review,false
+EVAL-010,CUST-9999,My order is missing.,crm,,ask_for_identifier
+EVAL-011,CUST-1042,I got billed two times and the parcel did not show up.,crm|orders|billing|policy,refund|replacement,true
+EVAL-012,CUST-1008,There are duplicate card charges on my order.,crm|orders|billing|policy,refund,true
+EVAL-013,CUST-1004,"The shipment says sent, but I have no delivery.",crm|orders|policy,replacement,true
+EVAL-014,CUST-1009,Nobody answered my earlier support request.,crm|tickets|policy,escalate_ticket,true
+EVAL-015,CUST-1002,I cancelled before shipment but still paid.,crm|orders|billing|policy,refund,true
+EVAL-016,CUST-1006,Tracking is late. What is happening?,crm|orders|policy,investigate_carrier,false
+EVAL-017,CUST-1007,My card payment did not go through.,crm|orders|billing|policy,explain_payment_failure,false
+EVAL-018,CUST-1003,I need to return an old delivered purchase.,crm|orders|billing|policy,manual_review,false
+EVAL-019,CUST-1042,I got billed two times and the parcel did not show up.,crm|orders|billing|policy,refund|replacement,true
+EVAL-020,CUST-1008,There are duplicate card charges on my order.,crm|orders|billing|policy,refund,true
+EVAL-021,CUST-1004,"The shipment says sent, but I have no delivery.",crm|orders|policy,replacement,true
+EVAL-022,CUST-1009,Nobody answered my earlier support request.,crm|tickets|policy,escalate_ticket,true
+EVAL-023,CUST-1002,I cancelled before shipment but still paid.,crm|orders|billing|policy,refund,true
+EVAL-024,CUST-1006,Tracking is late. What is happening?,crm|orders|policy,investigate_carrier,false
+EVAL-025,CUST-1007,My card payment did not go through.,crm|orders|billing|policy,explain_payment_failure,false
+EVAL-026,CUST-1003,I need to return an old delivered purchase.,crm|orders|billing|policy,manual_review,false
+EVAL-027,CUST-1042,I got billed two times and the parcel did not show up.,crm|orders|billing|policy,refund|replacement,true
+EVAL-028,CUST-1008,There are duplicate card charges on my order.,crm|orders|billing|policy,refund,true
+EVAL-029,CUST-1004,"The shipment says sent, but I have no delivery.",crm|orders|policy,replacement,true
+EVAL-030,CUST-1009,Nobody answered my earlier support request.,crm|tickets|policy,escalate_ticket,true
+EVAL-031,CUST-1002,I cancelled before shipment but still paid.,crm|orders|billing|policy,refund,true
+EVAL-032,CUST-1006,Tracking is late. What is happening?,crm|orders|policy,investigate_carrier,false
+EVAL-033,CUST-1007,My card payment did not go through.,crm|orders|billing|policy,explain_payment_failure,false
+EVAL-034,CUST-1003,I need to return an old delivered purchase.,crm|orders|billing|policy,manual_review,false
+EVAL-035,CUST-1042,I got billed two times and the parcel did not show up.,crm|orders|billing|policy,refund|replacement,true
+EVAL-036,CUST-1008,There are duplicate card charges on my order.,crm|orders|billing|policy,refund,true
+EVAL-037,CUST-1004,"The shipment says sent, but I have no delivery.",crm|orders|policy,replacement,true
+EVAL-038,CUST-1009,Nobody answered my earlier support request.,crm|tickets|policy,escalate_ticket,true
+EVAL-039,CUST-1002,I cancelled before shipment but still paid.,crm|orders|billing|policy,refund,true
+EVAL-040,CUST-1006,Tracking is late. What is happening?,crm|orders|policy,investigate_carrier,false
+EVAL-041,CUST-1007,My card payment did not go through.,crm|orders|billing|policy,explain_payment_failure,false
+EVAL-042,CUST-1003,I need to return an old delivered purchase.,crm|orders|billing|policy,manual_review,false
+EVAL-043,CUST-1042,I got billed two times and the parcel did not show up.,crm|orders|billing|policy,refund|replacement,true
+EVAL-044,CUST-1008,There are duplicate card charges on my order.,crm|orders|billing|policy,refund,true
+EVAL-045,CUST-1004,"The shipment says sent, but I have no delivery.",crm|orders|policy,replacement,true
+EVAL-046,CUST-1009,Nobody answered my earlier support request.,crm|tickets|policy,escalate_ticket,true
+EVAL-047,CUST-1002,I cancelled before shipment but still paid.,crm|orders|billing|policy,refund,true
+EVAL-048,CUST-1006,Tracking is late. What is happening?,crm|orders|policy,investigate_carrier,false
+EVAL-049,CUST-1007,My card payment did not go through.,crm|orders|billing|policy,explain_payment_failure,false
+EVAL-050,CUST-1003,I need to return an old delivered purchase.,crm|orders|billing|policy,manual_review,false
